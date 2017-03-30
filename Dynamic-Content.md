@@ -189,9 +189,9 @@ In order to reference a partial for a value that is dynamic, you simply add the 
 
 Template with dynamic object value that references a partial:
 ```yaml
-"user#>group":
+user#>group:
 user^>group:
-"foo#user>group":
+foo#user>group:
 for^user>group:
 ```
 
