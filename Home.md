@@ -2,12 +2,12 @@ Welcome to the lynx-docs wiki!
 
 There are four main concepts to consider when authoring a static server that servers application/lynx+json documents using lynx-docs. Those concepts are realms, templates, data, and variants.
 
-#Realms
+# Realms
 Realms are described in the lynx-json specification at [http://lynx-json.org/specification/realm/](http://lynx-json.org/specification/realm/).
 
 When authoring a the server folders are used to represent realms. Realms are analogous to resources. 
 
-#Templates
+# Templates
 Lynx templates are authored using YAML. For details on YAML syntax see [http://yaml.org/](http://yaml.org/).
 
 ## Template Files
