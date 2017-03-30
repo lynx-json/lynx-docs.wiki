@@ -1,5 +1,5 @@
 # Document Properties
-Lynx documents have special properties at the root of the document. These properties are `realm`, `base`, `context`, and `focus`. For details on the meaning and constraints for these values review the [lynx-json specification](http://lynx-json.org/specification/content/).
+Lynx documents have special properties at the root of the document. These properties are `realm`, `base`, `context`, and `focus`. For details on the meaning and constraints for these values review the [application/lynx+json specification](http://lynx-json.org/specification/content/).
 
 ## Realm
 Absolute `realm` example
