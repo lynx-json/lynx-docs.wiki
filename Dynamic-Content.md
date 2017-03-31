@@ -161,9 +161,10 @@ The `@` binding token is used to iterate over the values in a list.
 
 Template:
 ```yaml
-users@:
-  - name<:
-    age<:
+users:
+  - @users:
+      name<:
+      age<:
 ```
 
 Data:
