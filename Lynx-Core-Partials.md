@@ -3,6 +3,7 @@ Lynx-docs has a set of core partials that makes it easier to author [application
 
 ## Lynx partial
 [Reference](http://lynx-json.org/specification/content/)
+
 The `lynx` partial is the base partial that all other partials forward to. It's core function is to handle `spec.*` properties and put everything else in the value component of the value/spec pair.
 
 ### Examples
@@ -33,6 +34,7 @@ firstName>lynx:
 
 ## Text partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/text.html)
+
 The `text` partial can be used for all text values. It adds a hints array to the spec containing `text` and forwards everything else to the `lynx` partial.
 
 ### Examples
@@ -50,6 +52,7 @@ message>text:
 
 ## Line partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/line.html)
+
 The `line` partial can be used for all text values that don't include line feeds or carriage returns. It adds a hints array to the spec containing `line` and `text` and forwards everything else to the `lynx` partial.
 
 ### Examples
@@ -67,6 +70,7 @@ message>line:
 
 ## Label partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/label.html)
+
 The `label` partial can be used for all text values that are meant for labeling other content. It adds a hints array to the spec containing `label` and `text` and forwards everything else to the `lynx` partial.
 
 ### Examples
@@ -77,6 +81,7 @@ label>: A label
 
 ## Image partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/image.html)
+
 The `image` partial can be used for all text values that are meant for embedding image content. It adds a hints array to the spec containing `image` and `content` and forwards everything else to the `lynx` partial. It also adds default values for `src`, `type`, `width`, and `height` if they are not provided.
 
 ### Examples
@@ -97,6 +102,7 @@ pic>image:
 
 ## Container partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/container.html)
+
 The `container` partial can be used for generic container values (objects or arrays). It adds a hints array to the spec containing `container` and forwards everything else to the `lynx` partial. 
 
 ### Examples
@@ -114,6 +120,7 @@ greeting>container: [ { >text: Hello }, { >text: John } ]
 
 ## Header partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/header.html)
+
 The `header` partial can be used for container values meant to contain heading content. It adds a hints array to the spec containing `header` and `container` and forwards everything else to the `lynx` partial. 
 
 ### Examples
@@ -137,6 +144,7 @@ header>:
 
 ## Complement partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/complement.html)
+
 The `complement` partial can be used for container values meant to complement other content in the document. It adds a hints array to the spec containing `complement` and `container` and forwards everything else to the `lynx` partial. 
 
 ### Examples
@@ -148,6 +156,7 @@ complement>:
 
 ## Group partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/group.html)
+
 The `group` partial can be used for container values meant to convey content that is grouped together. It adds a hints array to the spec containing `group` and `container` and forwards everything else to the `lynx` partial. 
 
 ### Examples
@@ -165,6 +174,7 @@ group>: [ "The", "quick", "brown", "fox" ]
 
 ## List partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/list.html)
+
 The `list` partial can be used for container values meant to convey content that is related but distinct. It adds a hints array to the spec containing `list` and `container` and forwards everything else to the `lynx` partial. 
 
 ### Examples
@@ -182,6 +192,7 @@ list>: [ "Eggs", "Milk", "Butter" ]
 
 ## Table partial
 [Reference](http://lynx-json.org/specification/specifications/properties/hints/table.html)
+
 The `table` partial can be used for container values meant to convey a `list` of `group`. It adds a hints array to the spec containing `tabel`, `list` and `container` and forwards everything else to the `lynx` partial. 
 
 ### Examples
