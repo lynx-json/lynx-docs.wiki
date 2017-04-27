@@ -284,3 +284,24 @@ like>submit:
   action: /like/comments
   method: POST
 ````
+
+## Extension Properties
+[Reference](http://lynx-json.org/specification/specifications/properties/)
+
+Extension properties are a way to add custom metadata to a specification.
+
+Without Partials
+```yaml
+name:
+  spec:
+    hints: [text]
+    "http://example.com/extensions/property": someValue
+  value: John
+```
+
+Using Partials
+```yaml
+name>text:
+  "spec.http://example.com/extensions/property": someValue
+  value: John
+````
