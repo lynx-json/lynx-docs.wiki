@@ -203,3 +203,74 @@ table>:
   - >group: [ "R1 C1", "R1 C2", "R1 C3" ]
   - >group: [ "R2 C1", "R2 C2", "R2 C3" ]
 ```
+
+## Card partial
+[Reference](http://lynx-json.org/specification/specifications/properties/hints/card.html)
+
+The `card` partial can be used for containers that contain a small amount of discreet information. It adds a hints array to the spec containing `card` and `container` and forwards everything else to the `lynx` partial. 
+
+### Examples
+Simple card container
+```yaml
+card>:
+  header>:
+    label>: A Card
+  something>text: Line One
+  somethingElse>text: Line Two
+```
+
+## Form partial
+[Reference](http://lynx-json.org/specification/specifications/properties/hints/form.html)
+
+The `form` partial can be used for containers that are a boundary for a set of inputs to be submitted. It adds a hints array to the spec containing `form` and forwards everything else to the `lynx` partial. 
+
+### Examples
+Simple form container
+```yaml
+form>:
+  header>:
+    label>: My Form
+  firstName>container:
+    label>: First Name
+    input>text:
+      spec.input: firstName
+      spec.labeledBy: label     
+      value: John
+  lastName>container:
+    label>: Last Name
+    input>text:
+      spec.input: lastName
+      spec.labeledBy: label     
+      value: Doe
+  submit>:
+    label>: Submit this form
+    action: .
+    method: POST
+```
+
+## Link partial
+[Reference](http://lynx-json.org/specification/specifications/properties/hints/link.html)
+
+The `link` partial can be used for values that are hyperlinks to other content. It adds a hints array to the spec containing `link` and adds a `labeledBy` relationship if it contains a `label`. The remaining content is forwarded to the `lynx` partial. 
+
+### Examples
+Simple link
+```yaml
+link>:
+  label>: A link
+  href: /path/to/content/
+```
+
+## Submit partial
+[Reference](http://lynx-json.org/specification/specifications/properties/hints/submit.html)
+
+The `submit` partial can be used for values that describe how and where to submit `form` data. It adds a hints array to the spec containing `submit` and adds a `labeledBy` relationship if it contains a `label`. The remaining content is forwarded to the `lynx` partial. 
+
+### Examples
+Simple submit
+```yaml
+submit>:
+  label>: A Submit Control
+  action: /path/to/send/form-data
+  method: POST
+```
