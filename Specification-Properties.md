@@ -140,3 +140,67 @@ firstName>text:
 [Reference](http://lynx-json.org/specification/specifications/properties/validation/required.html)
 
 See examples in the Validation section above.
+
+### Text
+[Reference](http://lynx-json.org/specification/specifications/properties/validation/text.html)
+
+Without partials
+```yaml
+firstNameMessage: 
+  spec:
+    hints: [text] #hints are required
+  value: First Name must have at least 3 characters
+firstName:
+  spec:
+    hints: [text] #hints are required
+    input: true
+    validation:
+      text:
+        minLength: 3
+        invalid: firstNameMessage
+  value: John
+```
+
+Using Partials
+```yaml
+firstNameMessage>text: First Name must have at least 3 characters
+firstName>text:
+  spec.input: true
+  spec.validation:
+    text:
+      minLength: 3
+      invalid: firstNameMessage
+  value: John
+````
+
+### Number
+[Reference](http://lynx-json.org/specification/specifications/properties/validation/number.html)
+
+Without partials
+```yaml
+ageMessage: 
+  spec:
+    hints: [text] #hints are required
+  value: You must be at least 18
+age:
+  spec:
+    hints: [text] #hints are required
+    input: true
+    validation:
+      number:
+        min: 18
+        invalid: ageMessage
+  value: 12
+```
+
+Using Partials
+```yaml
+ageMessage>text: You must be at least 18
+age>text:
+  spec.input: true
+  spec.validation:
+    number:
+      min: 18
+      invalid: ageMessage
+  value: 12
+````
