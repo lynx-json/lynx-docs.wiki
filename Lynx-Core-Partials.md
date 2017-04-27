@@ -74,7 +74,7 @@ message>line:
 The `label` partial can be used for all text values that are meant for labeling other content. It adds a hints array to the spec containing `label` and `text` and forwards everything else to the `lynx` partial.
 
 ### Examples
-Simple line values
+Simple label value
 ```yaml
 label>: A label
 ```
