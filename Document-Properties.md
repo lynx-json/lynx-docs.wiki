@@ -5,38 +5,44 @@ Lynx documents have special properties at the root of the document. These proper
 Absolute `realm` example
 ``` yaml
 realm: http://www.example.com/process/step/
-restOfDocument:  
+>container:
+  restOfDocument:  
 ```
 
 Relative `realm` example. Absolute value is calculated relative to the realm of the current template.
 ```yaml
 realm: ./process/step/
-restOfDocument:  
+>container:
+  restOfDocument:  
 ```
 
 ## Base
 Base always needs to be an absolute URI
 ```yaml
 base: http://www.example.com/
-restOfDocument:
+>container:
+  restOfDocument:
 ```
 
 ## Context
 Absolute `context` example
 ``` yaml
 context: http://www.example.com/employees/john.doe/
-restOfDocument:  
+>container:
+  restOfDocument:  
 ```
 
 Relative `context` example. Absolute value is calculated relative to the realm of the current template.
 ```yaml
 context: ./employees/john.doe/
-restOfDocument:  
+>container:
+  restOfDocument:  
 ```
 
 ## Focus
 Focus is used to instruct the user agent which element to set focus to when the document is displayed.
 ```yaml
 focus: nameOfContentToFocus
-restOfDocument:
+>container:
+  restOfDocument:
 ```
