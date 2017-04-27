@@ -10,14 +10,14 @@ Without partials
 ```yaml
 greeting:
   spec:
-    hints: [text] #hints are required
+    hints: [text] 
     visibility: hidden
   value: Hello
 ```
 
 Using Partials
 ```yaml
-greeting>text: #partial adds the hints
+greeting>text: 
   spec.visibility: hidden
   value: Hello
 ````
@@ -29,7 +29,7 @@ Without partials
 ```yaml
 greeting:
   spec:
-    hints: [text] #hints are required
+    hints: [text] 
     name: greeting
   value: Hello
 ```
@@ -66,12 +66,12 @@ Without partials
 ```yaml
 firstNameSection:
   spec:
-    hints: [container] #hints are required
+    hints: [container]
   value:
     label: First Name
     firstName:
       spec:
-        hints: [text] #hints are required
+        hints: [text]
         input: true
         labeledBy: label
       value: John
@@ -94,7 +94,7 @@ Without partials
 ```yaml
 firstName:
   spec:
-    hints: [text] #hints are required
+    hints: [text] 
     input: true
   value: John
 ```
@@ -113,11 +113,11 @@ Without partials
 ```yaml
 firstNameRequiredMessage: 
   spec:
-    hints: [text] #hints are required
+    hints: [text] 
   value: First Name is Required
 firstName:
   spec:
-    hints: [text] #hints are required
+    hints: [text]
     input: true
     validation:
       required:
@@ -148,11 +148,11 @@ Without partials
 ```yaml
 firstNameMessage: 
   spec:
-    hints: [text] #hints are required
+    hints: [text] 
   value: First Name must have at least 3 characters
 firstName:
   spec:
-    hints: [text] #hints are required
+    hints: [text] 
     input: true
     validation:
       text:
@@ -180,11 +180,11 @@ Without partials
 ```yaml
 ageMessage: 
   spec:
-    hints: [text] #hints are required
+    hints: [text] 
   value: You must be at least 18
 age:
   spec:
-    hints: [text] #hints are required
+    hints: [text] 
     input: true
     validation:
       number:
@@ -203,4 +203,84 @@ age>text:
       min: 18
       invalid: ageMessage
   value: 12
+````
+
+### Content
+[Reference](http://lynx-json.org/specification/specifications/properties/validation/content.html)
+
+Without partials
+```yaml
+message: 
+  spec:
+    hints: [text] 
+  value: Must be a video smaller than 4 Mb
+movie:
+  spec:
+    hints: [content] 
+    input: true
+    validation:
+      content:
+        type: video/*
+        maxLength: 4000000
+        invalid: message
+  value: null
+```
+
+Using Partials
+```yaml
+message>text: Must be a video smaller than 4 Mb
+movie>content:
+  spec.input: true
+  spec.validation:
+    content:
+      type: video/*
+      maxLength: 4000000
+      invalid: message
+  value: null
+````
+
+## Submitter
+[Reference](http://lynx-json.org/specification/specifications/properties/submitter.html)
+
+Without partials
+```yaml
+label: 
+  spec:
+    hints: [label, text] 
+  value: What did you like about the movie?
+comments:
+  spec:
+    hints: [text]
+    input: true
+    labeledBy: label
+    submitter: like
+  value: null
+dislike:
+  spec:
+    hints: [submit]
+  value:
+    action: /dislike/comments
+    method: POST
+like:
+  spec:
+    hints: [submit]
+  value:
+    action: /like/comments
+    method: POST
+```
+
+Using Partials
+```yaml
+label>: What did you like about the movie?
+comments>text:
+  spec.input: true
+  spec.labeledBy: label
+  spec.submitter: like
+  value: null
+dislike>submit:
+  action: /dislike/comments
+  method: POST
+like>submit:
+  action: /like/comments
+  method: POST
 ````
