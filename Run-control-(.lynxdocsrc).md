@@ -2,6 +2,7 @@ You may create a run control file named .lynxdocsrc that defaults parameters lyn
 
 The .lynxdocsrc file is a YAML file that has the following format and keys:
 
+```
 root: #path string or array of path strings
 log: # error|warn|info|debug|trace
 export:
@@ -14,3 +15,4 @@ start:
 spec:
   dir: # directory to place specs in. If relative value, relative to process.cwd()
   url: # base uri to use when generating spec urls
+```
