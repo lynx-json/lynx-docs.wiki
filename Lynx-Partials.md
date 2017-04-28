@@ -1,6 +1,6 @@
 Lynx-docs includes partials that makes it easier to author [application/lynx+json content](http://lynx-json.org/specification/content/).
 
-## Lynx partial
+## `lynx` partial 
 [Specification Reference](http://lynx-json.org/specification/content/)
 
 The `lynx` partial is the base partial the partials described below delegate to. It's core function is to place `spec.*` properties in the `spec` object and put everything else in the `value` component of the value/spec pair.
@@ -31,7 +31,7 @@ firstName>lynx:
   value: John
 ```
 
-## Text partial
+## `text` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/text.html)
 
 The `text` partial is used for text values. It defaults `hints` to `["text"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -49,7 +49,7 @@ message>text:
   value: Hello
 ```
 
-## Line partial
+## `line` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/line.html)
 
 The `line` partial is used for text values that do not contain breaks. It defaults `hints` to `["line", "text"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -67,7 +67,7 @@ message>line:
   value: Hello
 ```
 
-## Label partial
+## `label` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/label.html)
 
 The `label` partial is used for values that represent a distinguishing name for another value. It defaults `hints` to `["label", "text"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -77,7 +77,7 @@ Simple label value
 ```yaml
 label>: A label
 ```
-## Container partial
+## `container` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/container.html)
 
 The `container` partial is used for values that contain other values. It defaults `hints` to `["container"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -95,7 +95,7 @@ Simple array containers
 greeting>container: [ { >text: Hello }, { >text: John } ]
 ```
 
-## Form partial
+## `form` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/form.html)
 
 The `form` partial is used for values that contain other values and should be interpreted as a form. It defaults `hints` to `["form"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -124,7 +124,7 @@ form>:
     method: POST
 ```
 
-## Link partial
+## `link` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/link.html)
 
 The `link` partial is used for values that represent a hyperlink to other content. It adds a `labeledBy` relationship if the value contains a `label`, defaults `hints` to `["link"]` on the `spec` object, and delegates to the `lynx` partial for additional processing.
@@ -137,7 +137,7 @@ link>:
   href: /path/to/content/
 ```
 
-## Submit partial
+## `submit` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/submit.html)
 
 The `submit` partial is used for values that defines how and where to submit form data. It adds a `labeledBy` relationship if the value contains a `label`, defaults `hints` to `["submit"]` on the `spec` object, and delegates to the `lynx` partial for additional processing.
@@ -151,7 +151,7 @@ submit>:
   method: POST
 ```
 
-## Header partial
+## `header` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/header.html)
 
 The `header` partial is used for values that introduce other content. It defaults `hints` to `["header","container"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -175,7 +175,7 @@ header>:
   label>: A label
 ```
 
-## Complement partial
+## `complement` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/complement.html)
 
 The `complement` partial is used for values that are secondary in nature to sibling values. It defaults `hints` to `["complement", "container"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -187,7 +187,7 @@ complement>:
   content>text: Some content for the complement
 ```
 
-## Group partial
+## `group` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/group.html)
 
 The `group` partial is used for values that contain other values that represent an idea. It defaults `hints` to `["group", "container"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -205,7 +205,7 @@ Simple array group
 group>: [ "The", "quick", "brown", "fox" ]
 ```
 
-## List partial
+## `list` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/list.html)
 
 The `list` partial is used for values that contain independent values that are related to each other in some way. It defaults `hints` to `["list","container"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -223,7 +223,7 @@ Simple array list
 list>: [ "Eggs", "Milk", "Butter" ]
 ```
 
-## Table partial
+## `table` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/table.html)
 
 The `table` partial is used for values that are a `list` of values that are comparable to each other. It defaults `hints` to `["table","list","container"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -237,7 +237,7 @@ table>:
   - >group: [ "R2 C1", "R2 C2", "R2 C3" ]
 ```
 
-## Card partial
+## `card` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/card.html)
 
 The `card` partial is used for values that contain other values that form a small amount of discrete information about a subject that has more depth. It defaults `hints` to `["card","container"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -252,7 +252,7 @@ card>:
   somethingElse>text: Line Two
 ```
 
-## Content partial
+## `content` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/content.html)
 
 The `content` partial is used for values meant to be embedded. It defaults `hints` to `["image", "content"]` on the `spec` object and delegates to the `lynx` partial for additional processing.
@@ -266,7 +266,7 @@ content>:
   alt: Description of content at src location
 ```
 
-## Image partial
+## `image` partial
 [Specification Reference](http://lynx-json.org/specification/specifications/properties/hints/image.html)
 
 The `image` partial is used for values meant to embed image content. It provides default values for `src`, `type`, `width`, and `height` if they are not provided, defaults `hints` to `["image", "content"]` on the `spec` object, and delegates to the `lynx` partial for additional processing.
