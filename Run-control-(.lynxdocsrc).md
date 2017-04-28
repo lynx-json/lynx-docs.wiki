@@ -8,10 +8,10 @@ log: # error|warn|info|debug|trace
 export:
   output: # output directory for templates
   format: # output template format
-  log: # overrides log.level at rc root for export.
+  log: # overrides log at root for export.
 start:
   port: # port to listen for requests on
-  log: # overrides log.level at rc root for start.
+  log: # overrides log at root for start.
 spec:
   dir: # directory to place specs in. If relative value, relative to process.cwd()
   url: # base uri to use when generating spec urls
