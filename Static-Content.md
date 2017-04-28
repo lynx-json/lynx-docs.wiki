@@ -1,4 +1,3 @@
-# Static Content
 Static content is embedded in the template and does not change.
 
 Static content scenarios
