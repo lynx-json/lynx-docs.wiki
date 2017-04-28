@@ -1,4 +1,3 @@
-# Dynamic Content
 Dynamic content changes based on the state of the application and therefore, must be provided by the server. Dynamic content is bound to the templates at runtime.
 
 Dynamic content values
