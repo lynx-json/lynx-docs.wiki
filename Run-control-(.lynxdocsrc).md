@@ -8,11 +8,9 @@ log: # error|warn|info|debug|trace
 export:
   output: # output directory for templates
   format: # output template format
-  root: # overrides `root` value for export
   log: # overrides `log` at for export
 start:
   port: # port to listen for requests on
-  root: # overrides `root` value for start
   log: # overrides log at root for start
 spec:
   dir: # directory to place specs in. If relative value, relative to process.cwd()
