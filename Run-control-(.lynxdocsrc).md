@@ -6,9 +6,9 @@ The .lynxdocsrc file is a YAML file that has the following format and keys:
 root: #path string or array of path strings
 log: # error|warn|info|debug|trace
 export:
-  root: # overrides `root` value for export
   output: # output directory for templates
   format: # output template format
+  root: # overrides `root` value for export
   log: # overrides `log` at for export
 start:
   port: # port to listen for requests on
