@@ -19,7 +19,7 @@ spec:
 
 #### `root`
 
-Path string or array of path strings that are the root realm(s) for the application. If the value(s) are relative, the absolute value(s) will be resolved relative to process.cwd(). The default value is ".".
+Path string or array of path strings that are the root realm(s) for the application. If the value(s) are relative, the absolute value(s) will be resolved relative to process.cwd(). The default value is `.`.
 
 #### `log`
 
