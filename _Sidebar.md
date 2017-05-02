@@ -1,13 +1,11 @@
 [Wiki Home](./)
 
-[Run control .lynxdocsrc](./Run-control-(.lynxdocsrc))
+Controlling lynx-docs
+- [Run control .lynxdocsrc](./Run-control-(.lynxdocsrc))
 
-[Lynx Partials](./lynx-partials)
-
-[Specification Properties](./specification-properties)
-
-[Lynx Document Properties](./document-properties)
-
-[Authoring Static Content](./static-content)
-
-[Authoring Dynamic Content](./dynamic-content)
+Authoring Content
+- [Lynx Partials](./lynx-partials)
+- [Specification Properties](./specification-properties)
+- [Document Properties](./document-properties)
+- [Static Content Examples](./static-content)
+- [Dynamic Content Examples](./dynamic-content)
