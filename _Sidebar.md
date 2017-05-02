@@ -4,6 +4,7 @@ Controlling lynx-docs
 - [Run control .lynxdocsrc](./Run-control-(.lynxdocsrc))
 
 Authoring Content
+- [Core Concepts](./Core-Authoring-Concepts)
 - [Lynx Partials](./lynx-partials)
 - [Specification Properties](./specification-properties)
 - [Document Properties](./document-properties)
