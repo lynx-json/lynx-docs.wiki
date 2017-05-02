@@ -1,6 +1,6 @@
 lynx-docs uses command line parameters to control processing. Command line parameters override any defaults that come from environment variables, or the [.lynxdocsrc](./Run-control-(.lynxdocsrc)) file.
 
-### shared parameters
+### shared command parameters
 
 shared parameters are shared between the `start` and `export` commands
 
@@ -14,7 +14,7 @@ Values are error | warn | info | debug | trace. The value chosen includes all lo
 
 ### `start` command parameters
 
-### `--port` or `-p`
+#### `--port` or `-p`
 
 The port for lynx-docs to listen for requests. The default value is `3000`.
 
@@ -30,8 +30,8 @@ The format to export the templates to. The default value is `handlebars`.
 
 #### `--spec.dir`
 
-The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is `.`.
+The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is to not export the specification objects.
 
 #### `---spec.url`
 
-This value will be prepended to a file name calculated during processing. For example a value of `/specs/` and a calculated filename of `default-md5hash.lnxs` will result in `/specs/default-md5hash.lnxs`. The default value is '/'.
+This value will be prepended to a file name calculated during processing. For example a value of `/specs/` and a calculated filename of `default-md5hash.lnxs` will result in `/specs/default-md5hash.lnxs`. The default value is to not export the specification objects.
