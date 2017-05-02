@@ -1,7 +1,8 @@
 [Wiki Home](./)
 
 Controlling lynx-docs
-- [Run control .lynxdocsrc](./Run-control-(.lynxdocsrc))
+- [Command Line Parameters](./Command-Line-Parameters)
+- [Run Control .lynxdocsrc](./Run-control-(.lynxdocsrc))
 
 Authoring Content
 - [Core Concepts](./Core-Authoring-Concepts)
