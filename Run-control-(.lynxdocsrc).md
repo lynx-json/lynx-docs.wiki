@@ -59,9 +59,9 @@ Container for `spec` handling settings.
 
 #### `spec.dir` 
 
-The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is `.`.
+The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is to not extract specification objects from the document.
 
 #### `spec.url` 
 
-This value will be prepended to a file name calculated during processing. For example a `spec.url` value of `/specs/` and a calculated filename of `default-md5hash.lnxs` will result in `/specs/default-md5hash.lnxs`. The default value is '/'.
+This value will be prepended to a file name calculated during processing. For example a `spec.url` value of `/specs/` and a calculated filename of `default-md5hash.lnxs` will result in `/specs/default-md5hash.lnxs`. Default is to not extract specification objects from the document.
 
