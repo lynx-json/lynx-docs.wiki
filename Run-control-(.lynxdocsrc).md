@@ -59,7 +59,7 @@ Container for `spec` handling settings.
 
 #### `spec.dir` 
 
-The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is `.'.
+The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is `.`.
 
 #### `spec.url` 
 
