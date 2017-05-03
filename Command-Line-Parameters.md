@@ -10,7 +10,7 @@ Path string that is a root realm for the application. May be included multiple t
 
 #### `--log` or `-l`
 
-Values are error | warn | info | debug | trace. The value chosen includes all logging messages at higher levels. The default value is `error`.
+Values are `error` | `warn` | `info` | `debug` | `trace`. The value chosen includes all logging messages at higher levels. The default value is `error`.
 
 ### `start` command parameters
 
