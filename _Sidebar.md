@@ -1,4 +1,4 @@
-[Wiki Home](./)
+[About lynx-docs](./)
 
 Controlling lynx-docs
 - [Command Line Parameters](./Command-Line-Parameters)
