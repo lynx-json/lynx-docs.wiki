@@ -25,10 +25,6 @@ Path string or array of path strings that are the root realm(s) for the applicat
 
 Values are `error` | `warn` | `info` | `debug` | `trace`. The value chosen includes all logging messages at higher levels. The default value is `error`. 
 
-#### `export`
-
-Container for `export` command settings.
-
 #### `export.output`
 
 Directory to export templates to. If the value is relative, the absolute value will be resolved relative to process.cwd(). The default is to export the templates to stdout.
@@ -41,10 +37,6 @@ The format to export the templates to. The default value is `handlebars`.
 
 Overrides `log` value for `export`.
 
-#### `start`
-
-Container for `start` command settings.
-
 #### `start.port`
 
 The port for lynx-docs to listen for requests. The default value is `3000`.
@@ -52,10 +44,6 @@ The port for lynx-docs to listen for requests. The default value is `3000`.
 #### `start.log`
 
 Overrides `log` value for `start`.
-
-#### `spec`
-
-Container for `spec` handling settings.
 
 #### `spec.dir` 
 
