@@ -202,7 +202,8 @@ users: []
 
 Result:
 ```yaml
-users: No Users
+users: 
+  - No Users
 ```
 
 ## <a name="dynamic-with-partial"></a>Dynamic Content with Partial
