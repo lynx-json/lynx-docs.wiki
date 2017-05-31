@@ -7,7 +7,7 @@ Dynamic content values
 - [Dynamic with Partial](#dynamic-with-partial)
 
 ## <a name="dynamic-text-value"></a>Dynamic Text
-### Simple data binding example.
+### Simple data binding
 The key in the template is the same as the key in the data that is being bound.
 
 Template:
@@ -183,6 +183,27 @@ users:
   - name: "User 2"
     age: "30"
 ```
+### Array binding with value for empty array
+The `^` binding token can be used to indicate a value to be output if the list being bound to is empty.
+
+Template:
+```yaml
+users:
+  - ^users: No Users
+  - @users:
+      name<:
+      age<:
+```
+
+Data:
+```yaml
+users: []
+```
+
+Result:
+```yaml
+users: No Users
+```
 
 ## <a name="dynamic-with-partial"></a>Dynamic Content with Partial
 In order to reference a partial for a value that is dynamic, you simply add the partial reference at the end of the key.
@@ -198,6 +219,17 @@ for^user>group:
 Data:
 ```yaml
 user: null
+```
+Result:
+```yaml
+  user:
+    spec: 
+      hints: [group, container]
+    value: null
+  foo:
+    spec: 
+      hints: [group, container]
+    value: null
 ```
 
 Template with dynamic array value that references a partial:
