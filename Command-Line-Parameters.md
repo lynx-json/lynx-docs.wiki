@@ -12,6 +12,14 @@ Path string that is a root realm for the application. May be included multiple t
 
 Values are `error` | `warn` | `info` | `debug` | `trace`. The value chosen includes all logging messages at higher levels. The default value is `error`.
 
+#### `--spec.dir`
+
+The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is to not extract specification objects from the template.
+
+#### `---spec.url`
+
+This value will be prepended to a file name calculated during processing. For example a value of `/specs/` and a calculated filename of `default-md5hash.lnxs` will result in `/specs/default-md5hash.lnxs`. Default is to not extract specification objects from the template.
+
 ### `start` command parameters
 
 #### `--port` or `-p`
@@ -27,11 +35,3 @@ Directory to export templates to. If the value is relative, the absolute value w
 #### `--format` or `-f`
 
 The format to export the templates to. The default value is `handlebars`.
-
-#### `--spec.dir`
-
-The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is to not extract specification objects from the document.
-
-#### `---spec.url`
-
-This value will be prepended to a file name calculated during processing. For example a value of `/specs/` and a calculated filename of `default-md5hash.lnxs` will result in `/specs/default-md5hash.lnxs`. Default is to not extract specification objects from the document.
