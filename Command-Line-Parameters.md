@@ -16,9 +16,13 @@ Values are `error` | `warn` | `info` | `debug` | `trace`. The value chosen inclu
 
 The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is to not extract specification objects from the template.
 
-#### `---spec.url`
+#### `--spec.url`
 
 This value will be prepended to a file name calculated during processing. For example a value of `/specs/` and a calculated filename of `default-md5hash.lnxs` will result in `/specs/default-md5hash.lnxs`. Default is to not extract specification objects from the template.
+
+#### `--spec.size`
+
+The minimum size (in bytes) of a specification file to extract. Specifications that are smaller than this size will not be extracted, but will be embedded in the template file and any Lynx JSON document created with the template.
 
 ### `start` command parameters
 
