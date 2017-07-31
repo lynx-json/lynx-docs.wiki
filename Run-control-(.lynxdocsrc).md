@@ -15,6 +15,7 @@ start:
 spec:
   dir: 
   url: 
+  size:
 ```
 
 #### `root`
@@ -53,3 +54,6 @@ The directory to write specification files into. If the value is relative, the a
 
 This value will be prepended to a file name calculated during processing. For example a `spec.url` value of `/specs/` and a calculated filename of `default-md5hash.lnxs` will result in `/specs/default-md5hash.lnxs`. Default is to not extract specification objects from the document.
 
+#### `spec.size`
+
+The minimum size (in bytes) of a specification file to extract. Specifications that are smaller than this size will not be extracted, but will be embedded in the template file and any Lynx JSON document created with the template.
