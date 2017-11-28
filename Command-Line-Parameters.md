@@ -12,10 +12,6 @@ Path string that is a root realm for the application. May be included multiple t
 
 Values are `error` | `warn` | `info` | `debug` | `trace`. The value chosen includes all logging messages at higher levels. The default value is `error`.
 
-#### `--linting`
-
-Values are `true` | `false`. `true` to lint JSON and Lynx content and `false` to disable linting. The default value is `true`.
-
 #### `--spec.dir`
 
 The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is to not extract specification objects from the template.
@@ -33,6 +29,10 @@ The minimum size (in bytes) of a specification file to extract. Specifications t
 #### `--port` or `-p`
 
 The port for lynx-docs to listen for requests. The default value is `3000`.
+
+#### `--linting`
+
+Values are `true` | `false`. `true` to lint JSON and Lynx content and `false` to disable linting. The default value is `true`.
 
 ### `export` command parameters
 
