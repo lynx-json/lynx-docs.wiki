@@ -56,7 +56,7 @@ Turns on json linting on or off. Default value is `true`
 
 #### `start.linting.lynx.baseHints`
 
-Array of strings that are domain specific base hints. This is needed when linting Lynx documents that have base hints that are not in the Lynx [base hints](http://lynx-json.org/specification/#base-hint).
+Array of strings that are domain specific base hints. This is needed when linting Lynx documents that have base hints that are not Lynx [base hints](http://lynx-json.org/specification/#base-hint).
 
 #### `start.log`
 
