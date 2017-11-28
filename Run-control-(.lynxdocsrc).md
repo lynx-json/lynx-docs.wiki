@@ -12,6 +12,10 @@ export:
 start: 
   port: 
   log: 
+  linting:
+    json:
+    lynx:
+      baseHints:
 spec:
   dir: 
   url: 
@@ -41,6 +45,18 @@ Overrides `log` value for `export`.
 #### `start.port`
 
 The port for lynx-docs to listen for requests. The default value is `3000`.
+
+#### `start.linting.json`
+
+Turns on json linting on or off. Default value is `true`
+
+#### `start.linting.lynx`
+
+Turns on json linting on or off. Default value is `true`
+
+#### `start.linting.lynx.baseHints`
+
+Array of strings that are domain specific base hints. This is needed when linting lynx documents that have base hints that are not in the http://lynx-json.org domain.
 
 #### `start.log`
 
