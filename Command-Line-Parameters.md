@@ -32,7 +32,7 @@ The port for lynx-docs to listen for requests. The default value is `3000`.
 
 #### `--linting`
 
-Values are `true` | `false`. `true` to lint JSON and Lynx content and `false` to disable linting. The default value is `true`.
+Values are `true` | `false`. `true` to lint JSON and Lynx content and report errors. `false` to disable linting. The default value is `true`.
 
 ### `export` command parameters
 
