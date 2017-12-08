@@ -48,11 +48,11 @@ The port for lynx-docs to listen for requests. The default value is `3000`.
 
 #### `start.linting.json`
 
-Turns on json linting on or off. Default value is `true`
+Turns JSON linting on or off. Default value is `true`
 
 #### `start.linting.lynx`
 
-Turns on json linting on or off. Default value is `true`
+Turns Lynx linting on or off. Default value is `true`
 
 #### `start.linting.lynx.baseHints`
 
