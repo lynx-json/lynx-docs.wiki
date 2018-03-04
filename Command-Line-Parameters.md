@@ -14,7 +14,7 @@ Values are `error` | `warn` | `info` | `debug` | `trace`. The value chosen inclu
 
 #### `--spec.dir`
 
-The directory to write specification files into. If the value is relative, the absolute value will be resolved relative to process.cwd(). Default is to not extract specification objects from the template.
+The directory to write specification files to. This value is evaluated as relative to the `--output` directory described in the `export` section of this document. Default is to not extract specification objects from the template.
 
 #### `--spec.url`
 
@@ -38,7 +38,7 @@ Values are `true` | `false`. `true` to lint JSON and Lynx content and report err
 
 #### `--output` or `-o`
 
-Directory to export templates to. If the value is relative, the absolute value will be resolved relative to process.cwd(). The default is to export the templates to stdout.
+Directory where exported templates and specification files, if extracted, are created. If the value is relative, the absolute value will be resolved relative to process.cwd(). The default is to export the templates to stdout.
 
 #### `--format` or `-f`
 
