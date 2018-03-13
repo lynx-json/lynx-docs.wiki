@@ -49,7 +49,7 @@ The port for lynx-docs to listen for requests. The default value is `3000`.
 
 #### `start.flatten`
 
-Turns specification and value flattening on or off. Flattening is the process of rolling up specification objects to the farther ancestor possible and condensing the value/spec pair where possible. The default value is `false`.
+Turns flattening on or off. Flattening is the process of rolling up specification objects to the farther ancestor possible and condensing the value/spec pairs where possible. The default value is `false`.
 
 #### `start.linting.json`
 
