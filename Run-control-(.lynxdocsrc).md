@@ -21,6 +21,8 @@ spec:
   dir: 
   url: 
   size:
+handlebars:
+  allowBindToZeroAndEmptyString:
 ```
 
 #### `root`
@@ -78,3 +80,7 @@ This value will be prepended to a file name calculated during processing. For ex
 #### `spec.size`
 
 The minimum size (in bytes) of a specification file to extract. Specifications that are smaller than this size will not be extracted, but will be embedded in the template file and any Lynx JSON document created with the template.
+
+#### `handlebars.allowBindToZeroAndEmptyString`
+
+Controls whether to generate handlebars syntax that allows binding to `0` or `""`. The default behavior is to treat `0` and `""` as falsey which results in `null` being emitted in simple binding scenarios. Set to `true` in order to allow binding to `0` and `""` instead of considering them falsey.
