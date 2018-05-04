@@ -17,6 +17,7 @@ start:
     json:
     lynx:
       baseHints:
+  handlers:
 spec:
   dir: 
   url: 
@@ -49,6 +50,10 @@ Overrides `log` value for `export`.
 
 The port for lynx-docs to listen for requests. The default value is `3000`.
 
+#### `start.log`
+
+Overrides `log` value for `start`.
+
 #### `start.flatten`
 
 Turns flattening on or off. Flattening is the process of rolling up specification objects to the farther ancestor possible and condensing the value/spec pairs where possible. The default value is `false`.
@@ -65,9 +70,9 @@ Turns Lynx linting on or off. Default value is `true`
 
 Array of strings that are domain specific base hints. This is needed when linting Lynx documents that have base hints that are not Lynx [base hints](http://lynx-json.org/specification/#base-hint).
 
-#### `start.log`
+#### `start.handlers`
 
-Overrides `log` value for `start`.
+Array of paths to modules that export a function with the following interface `function (req, res, next)`. Each path will be resolved relative to `process.cwd()` and each handler will be called for every request. Remember to call `next()` within your custom handler if you want subsequent handlers, including the core handlers, to be called.
 
 #### `spec.dir` 
 
