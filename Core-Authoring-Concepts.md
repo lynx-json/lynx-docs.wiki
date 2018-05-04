@@ -3,7 +3,7 @@ There are four main concepts to consider when authoring using lynx-docs. These c
 ## Realms
 Realms are described in the lynx-json specification at [http://lynx-json.org/specification/realm/](http://lynx-json.org/specification/realm/).
 
-Folders in the lynx-docs static server represent realms. Realms may contain template file(s), data file(s), static content file(s), other realm(s) or a .meta.realm.yml file. The .meta.realm.yml file can provide additional metadata for a realm but is not required.
+Folders in the lynx-docs static server represent realms. Realms may contain template file(s), data file(s), static content file(s), other realm(s) or a .meta.yml file. The .meta.yml file can provide additional metadata for a realm but is not required.
 
 ## Templates
 Lynx templates are authored using YAML. For details on YAML syntax see [http://yaml.org/](http://yaml.org/). Lynx templates are transformed to a template format that can to be bound to data in order to create the final document. In the lynx-docs static server templates are transformed to handlebars and then bound to static data files. In a dynamic server, the same handlebars templates are bound to dynamic data to create a dynamic application.
