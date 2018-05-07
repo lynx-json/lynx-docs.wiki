@@ -18,6 +18,7 @@ start:
     lynx:
       baseHints:
   handlers:
+  mime:
 spec:
   dir: 
   url: 
@@ -73,6 +74,10 @@ Array of strings that are domain specific base hints. This is needed when lintin
 #### `start.handlers`
 
 Array of paths to modules that export a function with the following interface `function (req, res, next)`. Each path will be resolved relative to `process.cwd()` and each handler will be called for every request. Remember to call `next()` within your custom handler if you want subsequent handlers, including the core handlers, to be called.
+
+#### `start.mime`
+
+An typeMap that is passed to `mime.define()` for defining custom mime types when serving static files. A typeMap is a map of type -> extensions. Details can be found at [https://github.com/broofa/node-mime#mimedefinetypemap-force--false](https://github.com/broofa/node-mime#mimedefinetypemap-force--false).
 
 #### `spec.dir` 
 
