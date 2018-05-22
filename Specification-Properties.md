@@ -1,4 +1,4 @@
-Lynx content is comprised of value/spec pairs where the value is the data and the spec (specification) provides metadata that describes the value. For details review the [application/lynx+json specification](http://lynx-json.org/specification/content/).
+Lynx content is comprised of value/spec pairs where the value is the data and the spec (specification) is metadata that describes the value. For details review the [application/lynx+json specification](http://lynx-json.org/specification/content/).
 
 In order to add information to the specification you can either create the value/spec pair explicitly or you can reference partials to reduce the amount of code you need to write. Below are examples of both approaches related to each property that may be added to the specification object.
 

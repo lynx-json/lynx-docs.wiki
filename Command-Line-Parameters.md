@@ -1,6 +1,6 @@
 lynx-docs uses command line parameters to control processing. Command line parameters override any defaults that come from environment variables, or the [.lynxdocsrc](./Run-control-(.lynxdocsrc)) file.
 
-### shared command parameters
+### shared parameters
 
 shared parameters are shared between the `start` and `export` commands
 

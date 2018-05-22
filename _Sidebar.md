@@ -1,13 +1,23 @@
+## lynx-docs documentation
+---
+
 [About lynx-docs](./)
 
-Controlling lynx-docs
-- [Command Line Parameters](./Command-Line-Parameters)
-- [Run Control .lynxdocsrc](./Run-control-(.lynxdocsrc))
+##### Controlling lynx-docs
+- [Command line parameters](./command-line-parameters)
+- [Run control (.lynxdocsrc)](./run-control-.lynxdocsrc-file)
 
-Authoring Content
-- [Core Concepts](./Core-Authoring-Concepts)
-- [Lynx Partials](./lynx-partials)
-- [Specification Properties](./specification-properties)
-- [Document Properties](./document-properties)
-- [Static Content Examples](./static-content)
-- [Dynamic Content Examples](./dynamic-content)
+###### Core concepts
+- [Core concepts](./core-authoring-concepts)
+- [Document properties](./document-properties)
+
+###### Template syntax
+- [Introduction](./syntax-intro)
+  - [Partials](./syntax-partials)
+  - [Databinding values](./syntax-databinding)
+  - [Iterating over arrays](./syntax-arrays)
+  - [Changing binding context](./syntax-bindingcontext)
+- [Lynx partials](./lynx-partials)
+- [Specification properties](./specification-properties)
+- [Static content examples](./static-content)
+- [Dynamic content examples](./dynamic-content)
