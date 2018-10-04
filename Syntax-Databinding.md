@@ -48,7 +48,7 @@ null
 
 Result:
 ```json
-{ name: "No name" }
+{ "name": "No name" }
 ```
 
 ### Binding literal value
