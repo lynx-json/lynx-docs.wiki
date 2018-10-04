@@ -7,11 +7,11 @@
 - [Command line parameters](./command-line-parameters)
 - [Run control (.lynxdocsrc)](./run-control-.lynxdocsrc-file)
 
-#### Core concepts
+### Core concepts
 - [Core concepts](./core-authoring-concepts)
 - [Document properties](./document-properties)
 
-#### Template syntax
+### Template syntax
 - [Introduction](./syntax-introduction)
   - [Partials](./partials-syntax)
   - [Databinding values](./databinding-syntax)
