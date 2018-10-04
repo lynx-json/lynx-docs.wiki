@@ -19,7 +19,9 @@ The interpreter looks at YAML tags for any of the following tokens:
 
 A YAML tag name must conform to the rules of YAML. Additionally, if the tag name contains any of the token characters listed above, it must be expressed as: 
 
-`[name][>][partial-name][<|=|#|^|@][binding-name]`
+```
+[name][>][partial-name][<|=|#|^|@][binding-name]
+```
 
 - `name` (optional) The name of the member in the resulting JSON document.
 - `>` (optional) Partial reference. A tag may have 0 or 1 partial reference. If a partial reference exists, then either `name` or `partial-name` are required to identify the partial reference.
