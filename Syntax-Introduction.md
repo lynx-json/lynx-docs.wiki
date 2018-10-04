@@ -6,16 +6,16 @@ The YAML document is parsed, interpreted, and then transformed into a Handlebars
 
 The interpreter looks at YAML tags for any of the following tokens:
 
-| Token      | Meaning                        |
-|------------|--------------------------------|
-| >          | include partial content        |
-| <          | data bind (escaped)            |
-| =          | data bind (literal)            |
-| #          | positive section (bind object) |
-| ^          | negative section               |
-| @          | iterate over items             |
-| ~          | placeholder (partial syntax)   |
-| *          | wildcard  (partial syntax)     |
+| Token      | Meaning                                                 |
+|------------|--------------------------------                         |
+| >          | [include partial content](./syntax-partial-referencing) |
+| <          | [data bind (escaped)](./syntax-databinding)             |
+| =          | [data bind (literal)](./syntax-databinding)             |
+| #          | [positive section (bind object)](./syntax-sections)     |
+| ^          | [negative section](./syntax-sections)                   |
+| @          | [iterate over items](./syntax-iterating)                |
+| ~          | placeholder (partial syntax)                            |
+| *          | wildcard  (partial syntax)                              |
 
 A YAML tag name must conform to the rules of YAML. Additionally, if the tag name contains any of the token characters listed above, it must be expressed as: 
 
