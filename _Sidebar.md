@@ -12,7 +12,7 @@
 - [Document properties](./document-properties)
 
 ###### Template syntax
-- [Introduction](./syntax-intro)
+- [Introduction](./syntax-introduction)
   - [Partials](./syntax-partials)
   - [Databinding values](./syntax-databinding)
   - [Iterating over arrays](./syntax-arrays)
