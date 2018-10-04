@@ -1,1 +1,0 @@
-Placeholder for changing binding context syntax documentation

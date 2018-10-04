@@ -13,10 +13,10 @@
 
 ### Template syntax
 - [Introduction](./syntax-introduction)
-  - [Partials](./partials-syntax)
-  - [Databinding values](./databinding-syntax)
-  - [Iterating over arrays](./arrays-syntax)
-  - [Changing binding context](./bindingcontext-syntax)
+  - [Referencing Partials](./syntax-partial-referencing)
+  - [Databinding values](./syntax-databinding)
+  - [Iterating over arrays](./syntax-iterating)
+  - [Sections](./syntax-sections)
 - [Lynx partials](./lynx-partials)
 - [Specification properties](./specification-properties)
 - [Static content examples](./static-content)
