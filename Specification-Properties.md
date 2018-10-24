@@ -19,7 +19,7 @@ Using Partials
 greeting>text: 
   spec.visibility: hidden
   value: Hello
-````
+```
 
 ## Name
 [Reference](http://lynx-json.org/specification/specifications/properties/name.html)
@@ -38,7 +38,7 @@ Using Partials
 greeting>text: 
   spec.name: greeting
   value: Hello
-````
+```
 
 ## Hints
 [Reference](http://lynx-json.org/specification/specifications/properties/hints.html)
@@ -56,7 +56,7 @@ Using Partials
 greeting>lynx: 
   spec.hints: [text]
   value: Hello
-````
+```
 
 ## Labeled By
 [Reference](http://lynx-json.org/specification/specifications/properties/labeled-by.html)
@@ -84,7 +84,7 @@ firstNameSection>section:
     spec.labeledBy: label
     spec.input: true
     value: John
-````
+```
 
 ## Input
 [Reference](http://lynx-json.org/specification/specifications/properties/input.html)
@@ -103,7 +103,7 @@ Using Partials
 firstName>text:
   spec.input: true
   value: John
-````
+```
 
 ## Validation
 [Reference](http://lynx-json.org/specification/specifications/properties/validation.html)
@@ -133,7 +133,7 @@ firstName>text:
     required:
       invalid: firstNameRequiredMessage
   value: John
-````
+```
 
 ### Required
 [Reference](http://lynx-json.org/specification/specifications/properties/validation/required.html)
@@ -170,7 +170,7 @@ firstName>text:
       minLength: 3
       invalid: firstNameMessage
   value: John
-````
+```
 
 ### Number
 [Reference](http://lynx-json.org/specification/specifications/properties/validation/number.html)
@@ -202,7 +202,7 @@ age>text:
       min: 18
       invalid: ageMessage
   value: 12
-````
+```
 
 ### Content
 [Reference](http://lynx-json.org/specification/specifications/properties/validation/content.html)
@@ -236,7 +236,7 @@ movie>content:
       maxLength: 4000000
       invalid: message
   value: null
-````
+```
 
 ## Submitter
 [Reference](http://lynx-json.org/specification/specifications/properties/submitter.html)
@@ -282,7 +282,7 @@ dislike>submit:
 like>submit:
   action: /like/comments
   method: POST
-````
+```
 
 ## Extension Properties
 [Reference](http://lynx-json.org/specification/specifications/properties/)
@@ -303,4 +303,4 @@ Using Partials
 name>text:
   "spec.http://example.com/extensions/property": someValue
   value: John
-````
+```

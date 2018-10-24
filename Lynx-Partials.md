@@ -20,7 +20,7 @@ greeting>lynx:
 
 Simple array containers
 ```yaml
-greeting>lynx: [ { >lynx: Hello }, { >lynx: John } ]
+greeting>lynx: [ { ">lynx": Hello }, { ">lynx": John } ]
 ```
 
 Taking responsibility for hints and other spec properties
@@ -92,7 +92,7 @@ greeting>container:
 
 Simple array containers
 ```yaml
-greeting>container: [ { >text: Hello }, { >text: John } ]
+greeting>container: [ { ">text": Hello }, { ">text": John } ]
 ```
 
 ## `form` partial
@@ -232,9 +232,9 @@ The `table` partial is used for values that are a `list` of values that are comp
 Simple table
 ```yaml
 table>:
-  - >group: [ "Column 1", "Column 2", "Column 3" ]
-  - >group: [ "R1 C1", "R1 C2", "R1 C3" ]
-  - >group: [ "R2 C1", "R2 C2", "R2 C3" ]
+  - ">group": [ "Column 1", "Column 2", "Column 3" ]
+  - ">group": [ "R1 C1", "R1 C2", "R1 C3" ]
+  - ">group": [ "R2 C1", "R2 C2", "R2 C3" ]
 ```
 
 ## `card` partial

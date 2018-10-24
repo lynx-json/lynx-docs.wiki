@@ -14,7 +14,7 @@
 ### Template syntax
 - [Introduction](./syntax-introduction)
 - [Referencing Partials](./syntax-partial-referencing)
-- [Databinding values](./syntax-databinding)
+- [Data binding values](./syntax-databinding)
 - [Iterating over arrays](./syntax-iterating)
 - [Sections](./syntax-sections)
 - [Lynx partials](./lynx-partials)
