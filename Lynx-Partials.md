@@ -1,4 +1,4 @@
-Lynx-docs includes partials that makes it easier to author [application/lynx+json content](http://lynx-json.org/specification/content/).
+`lynx-docs` includes partials that makes it easier to author [application/lynx+json content](http://lynx-json.org/specification/content/).
 
 ## `lynx` partial 
 [Specification Reference](http://lynx-json.org/specification/content/)

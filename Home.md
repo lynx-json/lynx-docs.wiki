@@ -1,4 +1,4 @@
-lynx-docs assists in creating [application/lynx+json](http://lynx-json.org/specification/) (Lynx) documents, the various states of those documents, and the connections between them.
+`lynx-docs` assists in creating [application/lynx+json](http://lynx-json.org/specification/) (Lynx) documents, the various states of those documents, and the connections between them.
 
 Lynx is a hypertext media type that was created to fit a perceived space between data formats with no connections (.json, .xml, etc.) and display formats (HTML, iOS, Android, etc.). A primary goal of Lynx is to separate process (hypertext) and information (data, metadata) from display, thereby allowing different display contexts (web, mobile, desktop, other) to present the information in a way appropriate for that medium. The separation further allows for the process and information to change separately from the display.
 

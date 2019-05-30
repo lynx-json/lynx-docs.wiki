@@ -6,6 +6,7 @@
 ### Controlling lynx-docs
 - [Command line parameters](./command-line-parameters)
 - [Run control (.lynxdocsrc)](./run-control-.lynxdocsrc-file)
+- [Runtime configuration with custom modules](./runtime-configuration-with-custom-modules)
 
 ### Core concepts
 - [Core concepts](./core-authoring-concepts)
